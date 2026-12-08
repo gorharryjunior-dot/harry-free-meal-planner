@@ -1,0 +1,1 @@
+document.querySelector('#form').onsubmit=e=>{e.preventDefault();let a=document.createElement('article'),h=document.createElement('h3'),p=document.createElement('p');h.textContent=day.value;p.textContent=meal.value;a.append(h,p);plans.append(a);e.target.reset();};
